@@ -1,0 +1,257 @@
+.qr-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.qr-layout {
+  display: flex;
+  gap: 15px;
+  margin-top: 33px;
+  margin-left: 20px;
+  /* align-items: stretch; */
+}
+
+.qr-list,
+.qr-container {
+  flex: 1;
+  background: #fff;
+  border-radius: 6px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  font-size: 13px;
+}
+
+.qr-tabs .active {
+  background: #4caf50;
+  color: #fff;
+}
+
+.qr-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  /* border: 1px solid #eee; */
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.qr-item img {
+  width: 50px;
+  height: 50px;
+  border: 1px solid #0c0c0c;
+}
+
+.qr-info h4 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.qr-info p {
+  margin: 2px 0;
+  font-size: 11px;
+  color: #555;
+}
+
+.qr-info span {
+  font-size: 11px;
+  color: #999;
+}
+
+.request-btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #4caf50;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 12px;
+  font-size: 12px;
+}
+
+.qr-request-item {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+  background: #f9f9f9;
+}
+
+.qr-request-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.qr-request-info img {
+  width: 60px;
+  height: 60px;
+  border: 1px solid #0c0c0c;
+  margin-top: 10px;
+}
+
+.qr-request-info h4 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.qr-request-info p {
+  margin: 2px 0;
+  font-size: 11px;
+  color: #555;
+}
+
+.qr-request-info span {
+  font-size: 11px;
+  color: #999;
+}
+
+.qr-request-status .status-icon {
+  font-size: 14px;
+}
+
+.QRleft-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 12px;
+}
+
+.QRleft-container img {
+  width: 25px;
+}
+
+.QRleft-container p {
+  font-size: 14px;
+  font-weight: 600;
+  color: #010f03;
+  margin: 0;
+}
+
+.qr-code {
+  width: 250px;
+  margin: 12px auto;
+  display: block;
+}
+
+.upi-id {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  margin: 8px 0;
+}
+
+.upi-id p {
+  margin: 0;
+  font-size: 15px;
+  color: #000000;
+  font-weight: 600;
+}
+
+.upi-id span {
+  font-weight: 600;
+}
+
+.copy-icon {
+  cursor: pointer;
+  font-size: 14px;
+  color: #2f6d37;
+}
+
+.ibrahim {
+  color: #555;
+  font-size: 15px;
+  margin: 5px 0 15px;
+  text-align: center;
+}
+
+.button-group {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.button-group button {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+}
+
+.download-btn,
+.share-btn {
+  background: #f5f5f5;
+  color: #333;
+}
+
+.qr-tabs {
+  display: flex;
+  border: 2px solid #2f6d3f; /* green border */
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  width: 100%; /* take full width of parent */
+  max-width: 700px; /* or set fixed size if you want */
+  margin-left: auto;
+  margin-right: auto; /* center align */
+}
+
+.qr-tabs button {
+  flex: 1; /* both tabs take equal space */
+  padding: 5px 35px; /* bigger padding for wider tabs */
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 16px;
+  font-weight: 500;
+  color: #2f6d3f;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.qr-tabs button.active {
+  background: #2f6d3f;
+  color: #fff;
+  border-radius: 8px;
+}
+.qr-request-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* left side vs right side */
+  background: #e6f9eb;
+  color: #2f6d37;
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-left {
+  display: flex;
+  align-items: center;
+  gap: 6px; /* small space between icon and text */
+}
+
+.arrow-info {
+  font-size: 18px; /* size of down arrow */
+  color: #2f6d37;
+  display: flex;
+  align-items: center;
+}

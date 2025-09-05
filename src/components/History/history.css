@@ -1,0 +1,290 @@
+
+.history-container {
+  font-family: "Inter", sans-serif;
+  padding: 30px;
+  background: #fff;
+  color: #333;
+  margin-top: 30px;
+}
+
+/* Header */
+.history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.history-header h1 {
+  font-size: 20px;
+  font-weight: 600;
+}
+.download-btn {
+  border: 1px solid #16a34a;
+  padding: 8px 14px;
+  border-radius: 6px;
+color: #2f6d37 !important;
+  cursor: pointer;
+  font-size: 14px;
+  background-color: #fff !important;
+  
+}
+
+.history-search {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.history-search input {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+.filter-btn {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+}
+
+/* Notice */
+.history-notice {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  padding: 12px 16px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.history-notice p {
+  font-size: 14px;
+  color: #374151;
+}
+.history-notice p span {
+  font-weight: 600;
+}
+
+
+/* Table */
+.history-table {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.history-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.history-table thead {
+  background: #f9fafb;
+  font-size: 13px;
+  color: #6b7280;
+  text-align: left;
+}
+.history-table th,
+.history-table td {
+  padding: 12px 16px;
+}
+.history-table tbody tr {
+  border-top: 1px solid #e5e7eb;
+}
+
+/* Account logo circle */
+.account-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.logo-circle {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.logo-circle.green {
+  background: #22c55e;
+}
+.logo-circle.purple {
+  background: #7c3aed;
+}
+.logo-circle.orange {
+  background: #f97316;
+}
+.logo-circle.blue {
+  background: #3b82f6;
+}
+
+/* Amount */
+.amount {
+  font-weight: 500;
+}
+
+/* Status */
+.status {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+.status.pending {
+  background: #fef9c3;
+  color: #92400e;
+}
+.status.failed {
+  background: #fee2e2;
+  color: #991b1b;
+}
+.status.success {
+  background: #dcfce7;
+  color: #166534;
+}
+
+/* View link */
+.view-link {
+  color: #16a34a;
+  font-weight: 500;
+  cursor: pointer;
+}
+.view-link:hover {
+  text-decoration: underline;
+}
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.pagination button {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 1px solid #ddd;
+  background: #fff;
+  color: #555;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.pagination button:hover:not(:disabled) {
+  border-color: #2f6d37;
+  color: #2f6d37;
+}
+
+.pagination button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pagination button.active {
+  background: #2f6d37;
+  color: #fff;
+  border: 1px solid #2f6d37;
+  font-weight: bold;
+}
+
+
+
+
+
+/* Modal Custom Styling */
+.settle-modal {
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.bg-light-green {
+  background: #eaf6ed;
+}
+
+.settlement-section span {
+  font-size: 14px;
+}
+
+.modal-body {
+  font-size: 15px;
+}
+
+.filter-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.filter-icon {
+  width: 34px;   /* size of the filter image */
+  height: 34px;
+  object-fit: contain;
+}
+
+
+.history-notice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f1faf3;         /* light green background */
+  border: 1px solid #2f6d37;   /* green border */
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 14px;
+}
+
+.notice-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #333;
+}
+
+.history-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.history-notice span {
+  font-weight: bold;
+  color: #2f6d37;
+}
+
+.settle-btn {
+  background: #2f6d37;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.settle-btn:hover {
+  background: #24552b;
+}
+
+.settle-icon {
+  width: 16px;
+  height: 16px;
+}
+
+.notice-left p{
+  margin: 0px;
+  margin-right: 6px;
+ 
+}
+.settle-icon{
+  width: 25px;
+  height: 25px;
+}

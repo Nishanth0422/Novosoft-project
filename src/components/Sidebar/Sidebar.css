@@ -1,0 +1,137 @@
+.sidebar {
+  width: 260px;
+  height: 100vh;
+  background-color: #42794a;
+  color: white;
+  border-radius: 16px 16px 0 0;
+  margin-top: 50px;
+  margin-left: 50px;
+  transition: transform 0.3s ease-in-out;
+}
+
+/* Menu item container */
+.menu-item {
+  padding: 10px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  color: #d1fae5;
+  transition: all 0.2s ease-in-out;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Hover effect */
+.menu-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+/* Default link style */
+.sidebar .menu-item a {
+  color: #d1fae5;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+/* Hover effect for link */
+.sidebar .menu-item a:hover {
+  color: white;
+}
+
+/* ✅ Active link (NavLink gives this class) */
+.active-link {
+  background-color: white;
+  color: #2f855a !important;
+  font-weight: 600;
+  border-radius: 12px;
+  padding: 6px 10px;
+  display: inline-block;
+}
+
+/* Active link text should also turn green */
+.active-link a {
+  color: #2f855a !important;
+}
+
+/* Dropdown arrow animation */
+.arrow-icon {
+  transition: transform 0.3s ease;
+}
+
+.arrow-icon.rotate {
+  transform: rotate(180deg);
+}
+
+/* Submenu styling */
+.submenu {
+  padding-left: 10px;
+  transition: all 0.3s ease;
+}
+
+/* Logo box */
+.logo-box {
+  background: white;
+  border: 1px solid #2f855a;
+  border-top: none;
+  padding: 10px;
+  border-radius: 0 0 16px 16px;
+  width: 260px;
+  margin-left: 50px;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Mobile Styles */
+.mobile-toggle {
+  display: none;
+  background: #2f855a;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: -240px;
+    height: 100vh;
+    margin: 0;
+    border-radius: 0;
+    z-index: 1000;
+  }
+
+  .sidebar.open {
+    left: 0;
+  }
+
+  .logo-box {
+    display: none; /* Hide bottom logo in mobile */
+  }
+
+  .mobile-toggle {
+    display: block;
+  }
+}
+.menu-item {
+  padding: 10px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  color: #d1fae5;
+  transition: all 0.2s ease-in-out;
+  text-decoration: none;
+}
+
+.menu-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.active-link {
+  background-color: white !important;
+  color: #2f855a !important;
+  font-weight: 600;
+}
